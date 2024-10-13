@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\bin\Debug\net8.0\iq_test.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\bin\Debug\net8.0\iq_test.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\bin\Debug\net8.0\iq_test.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\bin\Debug\net8.0\iq_test.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\bin\Debug\net8.0\iq_test.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\refint\iq_test.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\iq_test.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\iq_test\iq_test\obj\Debug\net8.0\ref\iq_test.dll

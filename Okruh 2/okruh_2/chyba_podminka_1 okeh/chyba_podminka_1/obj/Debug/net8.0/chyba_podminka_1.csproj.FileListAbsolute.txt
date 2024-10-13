@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\bin\Debug\net8.0\chyba_podminka_1.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\bin\Debug\net8.0\chyba_podminka_1.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\bin\Debug\net8.0\chyba_podminka_1.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\bin\Debug\net8.0\chyba_podminka_1.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\bin\Debug\net8.0\chyba_podminka_1.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\refint\chyba_podminka_1.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\chyba_podminka_1.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\chyba_podminka_1\chyba_podminka_1\obj\Debug\net8.0\ref\chyba_podminka_1.dll

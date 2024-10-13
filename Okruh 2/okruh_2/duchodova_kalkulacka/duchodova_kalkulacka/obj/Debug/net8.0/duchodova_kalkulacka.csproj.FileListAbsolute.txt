@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\bin\Debug\net8.0\duchodova_kalkulacka.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\bin\Debug\net8.0\duchodova_kalkulacka.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\bin\Debug\net8.0\duchodova_kalkulacka.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\bin\Debug\net8.0\duchodova_kalkulacka.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\bin\Debug\net8.0\duchodova_kalkulacka.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\refint\duchodova_kalkulacka.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\duchodova_kalkulacka.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\duchodova_kalkulacka\duchodova_kalkulacka\obj\Debug\net8.0\ref\duchodova_kalkulacka.dll

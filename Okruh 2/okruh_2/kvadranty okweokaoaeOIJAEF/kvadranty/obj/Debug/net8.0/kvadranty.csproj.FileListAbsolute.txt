@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\bin\Debug\net8.0\kvadranty.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\bin\Debug\net8.0\kvadranty.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\bin\Debug\net8.0\kvadranty.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\bin\Debug\net8.0\kvadranty.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\bin\Debug\net8.0\kvadranty.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\refint\kvadranty.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\kvadranty.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\kvadranty\kvadranty\obj\Debug\net8.0\ref\kvadranty.dll

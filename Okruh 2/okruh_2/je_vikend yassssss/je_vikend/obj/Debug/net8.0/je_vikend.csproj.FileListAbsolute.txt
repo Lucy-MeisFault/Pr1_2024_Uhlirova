@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\bin\Debug\net8.0\je_vikend.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\bin\Debug\net8.0\je_vikend.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\bin\Debug\net8.0\je_vikend.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\bin\Debug\net8.0\je_vikend.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\bin\Debug\net8.0\je_vikend.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\refint\je_vikend.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\je_vikend.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\je_vikend\je_vikend\obj\Debug\net8.0\ref\je_vikend.dll
