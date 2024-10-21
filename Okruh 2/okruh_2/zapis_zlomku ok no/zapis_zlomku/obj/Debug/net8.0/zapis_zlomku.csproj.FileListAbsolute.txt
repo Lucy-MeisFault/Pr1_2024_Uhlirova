@@ -13,3 +13,18 @@ C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zl
 C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.pdb
 C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.genruntimeconfig.cache
 C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku\zapis_zlomku\obj\Debug\net8.0\ref\zapis_zlomku.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\bin\Debug\net8.0\zapis_zlomku.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\bin\Debug\net8.0\zapis_zlomku.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\bin\Debug\net8.0\zapis_zlomku.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\bin\Debug\net8.0\zapis_zlomku.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\bin\Debug\net8.0\zapis_zlomku.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\refint\zapis_zlomku.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\zapis_zlomku.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\zapis_zlomku ok no\zapis_zlomku\obj\Debug\net8.0\ref\zapis_zlomku.dll

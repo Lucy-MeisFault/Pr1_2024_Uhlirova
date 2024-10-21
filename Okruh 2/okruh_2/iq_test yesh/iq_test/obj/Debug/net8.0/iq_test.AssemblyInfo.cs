@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("iq_test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+696fb9156fa62159e6b4569e6c9fc2e096320bf4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47f80610c2574ba70585469ebeccb7152bc5c273")]
 [assembly: System.Reflection.AssemblyProductAttribute("iq_test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("iq_test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

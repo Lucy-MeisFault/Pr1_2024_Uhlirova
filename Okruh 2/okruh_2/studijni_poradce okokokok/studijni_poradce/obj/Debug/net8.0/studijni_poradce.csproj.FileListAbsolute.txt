@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\bin\Debug\net8.0\studijni_poradce.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\bin\Debug\net8.0\studijni_poradce.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\bin\Debug\net8.0\studijni_poradce.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\bin\Debug\net8.0\studijni_poradce.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\bin\Debug\net8.0\studijni_poradce.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\refint\studijni_poradce.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\studijni_poradce.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\studijni_poradce\studijni_poradce\obj\Debug\net8.0\ref\studijni_poradce.dll

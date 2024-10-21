@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\bin\Debug\net8.0\delka_slova.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\bin\Debug\net8.0\delka_slova.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\bin\Debug\net8.0\delka_slova.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\bin\Debug\net8.0\delka_slova.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\bin\Debug\net8.0\delka_slova.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\refint\delka_slova.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\delka_slova.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\delka_slova\delka_slova\obj\Debug\net8.0\ref\delka_slova.dll

@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\bin\Debug\net8.0\dnu_v_mesici.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\bin\Debug\net8.0\dnu_v_mesici.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\bin\Debug\net8.0\dnu_v_mesici.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\bin\Debug\net8.0\dnu_v_mesici.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\bin\Debug\net8.0\dnu_v_mesici.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\refint\dnu_v_mesici.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\dnu_v_mesici.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\dnu_v_mesici okaiiiiiii\dnu_v_mesici\obj\Debug\net8.0\ref\dnu_v_mesici.dll

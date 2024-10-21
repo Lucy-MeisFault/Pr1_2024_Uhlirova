@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\zapis_zlomku\\",
+  "WorkspaceRootPath": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\zapis_zlomku ok no\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F6A52ED2-EA60-42FD-93B0-F187C39488C7}|zapis_zlomku\\zapis_zlomku.csproj|c:\\users\\jakub\\onedrive\\plocha\\programing\\pr1_2024_uhl-\\okruh 2\\okruh_2\\zapis_zlomku\\zapis_zlomku\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F6A52ED2-EA60-42FD-93B0-F187C39488C7}|zapis_zlomku\\zapis_zlomku.csproj|c:\\users\\jakub\\onedrive\\plocha\\programing\\pr1_2024_uhl-\\okruh 2\\okruh_2\\zapis_zlomku ok no\\zapis_zlomku\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F6A52ED2-EA60-42FD-93B0-F187C39488C7}|zapis_zlomku\\zapis_zlomku.csproj|solutionrelative:zapis_zlomku\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -23,11 +23,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\zapis_zlomku\\zapis_zlomku\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\zapis_zlomku ok no\\zapis_zlomku\\Program.cs",
               "RelativeDocumentMoniker": "zapis_zlomku\\Program.cs",
-              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\zapis_zlomku\\zapis_zlomku\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\zapis_zlomku ok no\\zapis_zlomku\\Program.cs",
               "RelativeToolTip": "zapis_zlomku\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-10-13T14:01:06.145Z",
               "EditorCaption": ""

@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\samohlaska yessir\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B370F6-9546-42E2-8FAA-6A258C2CA7B4}|samohlaska\\samohlaska.csproj|c:\\users\\jakub\\onedrive\\plocha\\programing\\pr1_2024_uhl-\\okruh 2\\okruh_2\\samohlaska yessir\\samohlaska\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B370F6-9546-42E2-8FAA-6A258C2CA7B4}|samohlaska\\samohlaska.csproj|solutionrelative:samohlaska\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\AppData\\Local\\Temp\\9a64d7a1-a9ee-4bbf-b4c6-59ec4c6e10bc_Prcovceni-Je-samohlaska (1).zip.0bc\\Prcovceni-Je-samohlaska\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\samohlaska yessir\\samohlaska\\Program.cs",
+              "RelativeDocumentMoniker": "samohlaska\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programing\\Pr1_2024_Uhl-\\Okruh 2\\okruh_2\\samohlaska yessir\\samohlaska\\Program.cs*",
+              "RelativeToolTip": "samohlaska\\Program.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwCMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T07:00:25.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cs [Jen pro \u010Dten\u00ED]",
+              "DocumentMoniker": "C:\\Users\\admin\\AppData\\Local\\Temp\\9a64d7a1-a9ee-4bbf-b4c6-59ec4c6e10bc_Prcovceni-Je-samohlaska (1).zip.0bc\\Prcovceni-Je-samohlaska\\main.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\admin\\AppData\\Local\\Temp\\9a64d7a1-a9ee-4bbf-b4c6-59ec4c6e10bc_Prcovceni-Je-samohlaska (1).zip.0bc\\Prcovceni-Je-samohlaska\\main.cs",
+              "ToolTip": "C:\\Users\\admin\\AppData\\Local\\Temp\\9a64d7a1-a9ee-4bbf-b4c6-59ec4c6e10bc_Prcovceni-Je-samohlaska (1).zip.0bc\\Prcovceni-Je-samohlaska\\main.cs [Jen pro \u010Dten\u00ED]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\admin\\AppData\\Local\\Temp\\9a64d7a1-a9ee-4bbf-b4c6-59ec4c6e10bc_Prcovceni-Je-samohlaska (1).zip.0bc\\Prcovceni-Je-samohlaska\\main.cs [Jen pro \u010Dten\u00ED]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-06T08:06:27.037Z",
+              "EditorCaption": " [Jen pro \u010Dten\u00ED]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

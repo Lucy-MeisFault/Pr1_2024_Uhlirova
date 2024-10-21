@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\bin\Debug\net8.0\znamkovac.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\bin\Debug\net8.0\znamkovac.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\bin\Debug\net8.0\znamkovac.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\bin\Debug\net8.0\znamkovac.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\bin\Debug\net8.0\znamkovac.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\refint\znamkovac.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\znamkovac.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh 2\okruh_2\znamkovac\znamkovac\obj\Debug\net8.0\ref\znamkovac.dll
