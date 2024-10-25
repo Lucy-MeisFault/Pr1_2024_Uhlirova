@@ -8,8 +8,8 @@
             Console.WriteLine("Chceš zadat čísla ručně nebo použít náhodná čísla? (1 = ruční, 2 = náhodná)");
             int rozhodnuti = int.Parse(Console.ReadLine());
 
-            float cislo1;
-            float cislo2;
+            int cislo1;
+            int cislo2;
             string operace = "";
             float vysledek;
 
