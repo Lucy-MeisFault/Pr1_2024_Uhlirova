@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\bin\Debug\net8.0\MalaNasobilka.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\bin\Debug\net8.0\MalaNasobilka.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\bin\Debug\net8.0\MalaNasobilka.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\bin\Debug\net8.0\MalaNasobilka.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\bin\Debug\net8.0\MalaNasobilka.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\refint\MalaNasobilka.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\MalaNasobilka.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MalaNasobilka\MalaNasobilka\obj\Debug\net8.0\ref\MalaNasobilka.dll

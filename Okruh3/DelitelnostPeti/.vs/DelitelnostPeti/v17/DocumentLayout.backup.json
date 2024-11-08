@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\delta materialy\\_24_25\\1. rocnik\\kody_cvicebnice\\okruh3\\DelitelnostPeti\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9B2127F-46C6-4A60-A55E-4FEB461780F4}|DelitelnostPeti\\DelitelnostPeti.csproj|c:\\users\\admin\\desktop\\delta materialy\\_24_25\\1. rocnik\\kody_cvicebnice\\okruh3\\delitelnostpeti\\delitelnostpeti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9B2127F-46C6-4A60-A55E-4FEB461780F4}|DelitelnostPeti\\DelitelnostPeti.csproj|solutionrelative:delitelnostpeti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\delta materialy\\_24_25\\1. rocnik\\kody_cvicebnice\\okruh3\\DelitelnostPeti\\DelitelnostPeti\\Program.cs",
+              "RelativeDocumentMoniker": "DelitelnostPeti\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\delta materialy\\_24_25\\1. rocnik\\kody_cvicebnice\\okruh3\\DelitelnostPeti\\DelitelnostPeti\\Program.cs",
+              "RelativeToolTip": "DelitelnostPeti\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-18T10:47:14.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\bin\Debug\net8.0\HadejKolikMyslim.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\bin\Debug\net8.0\HadejKolikMyslim.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\bin\Debug\net8.0\HadejKolikMyslim.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\bin\Debug\net8.0\HadejKolikMyslim.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\bin\Debug\net8.0\HadejKolikMyslim.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\refint\HadejKolikMyslim.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\HadejKolikMyslim.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\HadejKolikMyslim\HadejKolikMyslim\obj\Debug\net8.0\ref\HadejKolikMyslim.dll

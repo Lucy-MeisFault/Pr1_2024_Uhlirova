@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\bin\Debug\net8.0\SoucetCiselInterval.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\bin\Debug\net8.0\SoucetCiselInterval.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\bin\Debug\net8.0\SoucetCiselInterval.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\bin\Debug\net8.0\SoucetCiselInterval.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\bin\Debug\net8.0\SoucetCiselInterval.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\refint\SoucetCiselInterval.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\SoucetCiselInterval.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetCiselInterval\SoucetCiselInterval\obj\Debug\net8.0\ref\SoucetCiselInterval.dll

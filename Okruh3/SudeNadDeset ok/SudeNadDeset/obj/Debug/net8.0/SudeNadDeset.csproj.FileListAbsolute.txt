@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\bin\Debug\net8.0\SudeNadDeset.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\bin\Debug\net8.0\SudeNadDeset.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\bin\Debug\net8.0\SudeNadDeset.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\bin\Debug\net8.0\SudeNadDeset.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\bin\Debug\net8.0\SudeNadDeset.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\refint\SudeNadDeset.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\SudeNadDeset.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SudeNadDeset\SudeNadDeset\obj\Debug\net8.0\ref\SudeNadDeset.dll

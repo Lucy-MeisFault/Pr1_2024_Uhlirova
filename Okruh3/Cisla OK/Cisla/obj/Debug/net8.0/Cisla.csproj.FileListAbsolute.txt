@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\bin\Debug\net8.0\Cisla.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\bin\Debug\net8.0\Cisla.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\bin\Debug\net8.0\Cisla.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\bin\Debug\net8.0\Cisla.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\bin\Debug\net8.0\Cisla.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\refint\Cisla.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\Cisla.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Cisla\Cisla\obj\Debug\net8.0\ref\Cisla.dll
