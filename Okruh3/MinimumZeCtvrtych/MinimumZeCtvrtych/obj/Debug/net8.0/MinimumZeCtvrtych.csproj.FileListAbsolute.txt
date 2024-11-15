@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\bin\Debug\net8.0\MinimumZeCtvrtych.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\bin\Debug\net8.0\MinimumZeCtvrtych.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\bin\Debug\net8.0\MinimumZeCtvrtych.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\bin\Debug\net8.0\MinimumZeCtvrtych.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\bin\Debug\net8.0\MinimumZeCtvrtych.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\refint\MinimumZeCtvrtych.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\MinimumZeCtvrtych.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\MinimumZeCtvrtych\MinimumZeCtvrtych\obj\Debug\net8.0\ref\MinimumZeCtvrtych.dll

@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\bin\Debug\net8.0\SerieSestek.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\bin\Debug\net8.0\SerieSestek.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\bin\Debug\net8.0\SerieSestek.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\bin\Debug\net8.0\SerieSestek.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\bin\Debug\net8.0\SerieSestek.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\refint\SerieSestek.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\SerieSestek.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SerieSestek\SerieSestek\obj\Debug\net8.0\ref\SerieSestek.dll

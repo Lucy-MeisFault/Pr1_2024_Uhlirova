@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\bin\Debug\net8.0\PoctyPodleParity.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\bin\Debug\net8.0\PoctyPodleParity.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\bin\Debug\net8.0\PoctyPodleParity.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\bin\Debug\net8.0\PoctyPodleParity.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\bin\Debug\net8.0\PoctyPodleParity.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\refint\PoctyPodleParity.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\PoctyPodleParity.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\PoctyPodleParity\PoctyPodleParity\obj\Debug\net8.0\ref\PoctyPodleParity.dll

@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\bin\Debug\net8.0\DelitelnostPeti.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\bin\Debug\net8.0\DelitelnostPeti.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\bin\Debug\net8.0\DelitelnostPeti.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\bin\Debug\net8.0\DelitelnostPeti.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\bin\Debug\net8.0\DelitelnostPeti.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\refint\DelitelnostPeti.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\DelitelnostPeti.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\DelitelnostPeti\DelitelnostPeti\obj\Debug\net8.0\ref\DelitelnostPeti.dll

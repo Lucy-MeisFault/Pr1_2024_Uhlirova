@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\bin\Debug\net8.0\KdyPadne6.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\bin\Debug\net8.0\KdyPadne6.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\bin\Debug\net8.0\KdyPadne6.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\bin\Debug\net8.0\KdyPadne6.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\bin\Debug\net8.0\KdyPadne6.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\refint\KdyPadne6.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\KdyPadne6.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KdyPadne6\KdyPadne6\obj\Debug\net8.0\ref\KdyPadne6.dll

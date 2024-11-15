@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\bin\Debug\net8.0\NactiSude.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\bin\Debug\net8.0\NactiSude.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\bin\Debug\net8.0\NactiSude.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\bin\Debug\net8.0\NactiSude.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\bin\Debug\net8.0\NactiSude.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\refint\NactiSude.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\NactiSude.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\NactiSude\NactiSude\obj\Debug\net8.0\ref\NactiSude.dll
