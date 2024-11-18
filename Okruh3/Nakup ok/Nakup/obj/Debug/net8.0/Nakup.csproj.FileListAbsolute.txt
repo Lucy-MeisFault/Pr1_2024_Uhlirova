@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\bin\Debug\net8.0\Nakup.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\bin\Debug\net8.0\Nakup.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\bin\Debug\net8.0\Nakup.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\bin\Debug\net8.0\Nakup.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\bin\Debug\net8.0\Nakup.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\refint\Nakup.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\Nakup.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Nakup\Nakup\obj\Debug\net8.0\ref\Nakup.dll

@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\bin\Debug\net8.0\SoucetZadanychCisel.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\bin\Debug\net8.0\SoucetZadanychCisel.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\bin\Debug\net8.0\SoucetZadanychCisel.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\bin\Debug\net8.0\SoucetZadanychCisel.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\bin\Debug\net8.0\SoucetZadanychCisel.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\refint\SoucetZadanychCisel.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\SoucetZadanychCisel.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\SoucetZadanychCisel\SoucetZadanychCisel\obj\Debug\net8.0\ref\SoucetZadanychCisel.dll

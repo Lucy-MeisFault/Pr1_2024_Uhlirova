@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\bin\Debug\net8.0\KNP.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\bin\Debug\net8.0\KNP.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\bin\Debug\net8.0\KNP.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\bin\Debug\net8.0\KNP.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\bin\Debug\net8.0\KNP.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\refint\KNP.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\KNP.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\KNP\KNP\obj\Debug\net8.0\ref\KNP.dll

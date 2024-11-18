@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\bin\Debug\net8.0\Maximum.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\bin\Debug\net8.0\Maximum.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\bin\Debug\net8.0\Maximum.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\bin\Debug\net8.0\Maximum.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\bin\Debug\net8.0\Maximum.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\refint\Maximum.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\Maximum.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\Maximum\Maximum\obj\Debug\net8.0\ref\Maximum.dll

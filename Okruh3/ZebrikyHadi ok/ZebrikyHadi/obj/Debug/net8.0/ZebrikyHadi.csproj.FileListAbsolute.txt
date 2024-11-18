@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\bin\Debug\net8.0\ZebrikyHadi.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\bin\Debug\net8.0\ZebrikyHadi.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\bin\Debug\net8.0\ZebrikyHadi.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\bin\Debug\net8.0\ZebrikyHadi.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\bin\Debug\net8.0\ZebrikyHadi.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\refint\ZebrikyHadi.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ZebrikyHadi.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\ZebrikyHadi\ZebrikyHadi\obj\Debug\net8.0\ref\ZebrikyHadi.dll

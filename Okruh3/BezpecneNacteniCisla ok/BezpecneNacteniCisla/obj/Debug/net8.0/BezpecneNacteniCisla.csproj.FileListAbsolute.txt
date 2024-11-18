@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\bin\Debug\net8.0\BezpecneNacteniCisla.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\bin\Debug\net8.0\BezpecneNacteniCisla.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\bin\Debug\net8.0\BezpecneNacteniCisla.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\bin\Debug\net8.0\BezpecneNacteniCisla.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\bin\Debug\net8.0\BezpecneNacteniCisla.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\refint\BezpecneNacteniCisla.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\BezpecneNacteniCisla.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\Okruh3\BezpecneNacteniCisla\BezpecneNacteniCisla\obj\Debug\net8.0\ref\BezpecneNacteniCisla.dll
