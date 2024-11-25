@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\bin\Debug\net8.0\sectiCislaSudePozice.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\bin\Debug\net8.0\sectiCislaSudePozice.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\bin\Debug\net8.0\sectiCislaSudePozice.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\bin\Debug\net8.0\sectiCislaSudePozice.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\bin\Debug\net8.0\sectiCislaSudePozice.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\refint\sectiCislaSudePozice.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\sectiCislaSudePozice.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\sectiCislaSudePozice\sectiCislaSudePozice\obj\Debug\net8.0\ref\sectiCislaSudePozice.dll

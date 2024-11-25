@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\bin\Debug\net8.0\NamalujObdelnik.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\bin\Debug\net8.0\NamalujObdelnik.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\bin\Debug\net8.0\NamalujObdelnik.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\bin\Debug\net8.0\NamalujObdelnik.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\bin\Debug\net8.0\NamalujObdelnik.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\refint\NamalujObdelnik.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\NamalujObdelnik.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujObdelnik\NamalujObdelnik\obj\Debug\net8.0\ref\NamalujObdelnik.dll

@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\bin\Debug\net8.0\Bonus_namalujKruh.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\bin\Debug\net8.0\Bonus_namalujKruh.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\bin\Debug\net8.0\Bonus_namalujKruh.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\bin\Debug\net8.0\Bonus_namalujKruh.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\bin\Debug\net8.0\Bonus_namalujKruh.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\refint\Bonus_namalujKruh.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\Bonus_namalujKruh.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Bonus_namalujKruh\Bonus_namalujKruh\obj\Debug\net8.0\ref\Bonus_namalujKruh.dll

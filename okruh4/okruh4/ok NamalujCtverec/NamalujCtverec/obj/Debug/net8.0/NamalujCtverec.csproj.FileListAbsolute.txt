@@ -1,0 +1,30 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\refint\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\ref\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\bin\Debug\net8.0\NamalujCtverec.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\refint\NamalujCtverec.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\NamalujCtverec.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\ok NamalujCtverec\NamalujCtverec\obj\Debug\net8.0\ref\NamalujCtverec.dll

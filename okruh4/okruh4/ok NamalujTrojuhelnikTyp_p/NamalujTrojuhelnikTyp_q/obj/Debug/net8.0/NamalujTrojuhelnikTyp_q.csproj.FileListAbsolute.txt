@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\bin\Debug\net8.0\NamalujTrojuhelnikTyp_q.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\bin\Debug\net8.0\NamalujTrojuhelnikTyp_q.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\bin\Debug\net8.0\NamalujTrojuhelnikTyp_q.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\bin\Debug\net8.0\NamalujTrojuhelnikTyp_q.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\bin\Debug\net8.0\NamalujTrojuhelnikTyp_q.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\refint\NamalujTrojuhelnikTyp_q.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\NamalujTrojuhelnikTyp_q.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\NamalujTrojuhelnikTyp_p\NamalujTrojuhelnikTyp_q\obj\Debug\net8.0\ref\NamalujTrojuhelnikTyp_q.dll

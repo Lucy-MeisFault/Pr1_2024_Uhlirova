@@ -1,0 +1,15 @@
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\bin\Debug\net8.0\Trjuhelniktyp_q.exe
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\bin\Debug\net8.0\Trjuhelniktyp_q.deps.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\bin\Debug\net8.0\Trjuhelniktyp_q.runtimeconfig.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\bin\Debug\net8.0\Trjuhelniktyp_q.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\bin\Debug\net8.0\Trjuhelniktyp_q.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.AssemblyInfoInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.AssemblyInfo.cs
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.csproj.CoreCompileInputs.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.sourcelink.json
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\refint\Trjuhelniktyp_q.dll
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.pdb
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\Trjuhelniktyp_q.genruntimeconfig.cache
+C:\Users\jakub\OneDrive\Plocha\programing\Pr1_2024_Uhl-\okruh4\okruh4\Trjuhelniktyp_q\Trjuhelniktyp_q\obj\Debug\net8.0\ref\Trjuhelniktyp_q.dll
