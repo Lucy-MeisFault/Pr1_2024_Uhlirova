@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NamalujObdelnik")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f49fe64522081c453da4440637ba399e982aea01")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e87b59091c3c2b501828babdd39291d945772bbf")]
 [assembly: System.Reflection.AssemblyProductAttribute("NamalujObdelnik")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NamalujObdelnik")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
