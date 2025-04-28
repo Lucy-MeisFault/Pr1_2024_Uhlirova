@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\bin\Debug\net8.0\sport or somethingig.exe
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\bin\Debug\net8.0\sport or somethingig.deps.json
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\bin\Debug\net8.0\sport or somethingig.runtimeconfig.json
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\bin\Debug\net8.0\sport or somethingig.dll
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\bin\Debug\net8.0\sport or somethingig.pdb
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.AssemblyInfo.cs
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.dll
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\refint\sport or somethingig.dll
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.pdb
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\sport or somethingig.genruntimeconfig.cache
+C:\Users\jakub\source\repos\sport or somethingig\sport or somethingig\obj\Debug\net8.0\ref\sport or somethingig.dll

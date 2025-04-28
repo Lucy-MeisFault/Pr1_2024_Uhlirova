@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|c:\\users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|solutionrelative:sport or somethingig\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|c:\\users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\klub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|solutionrelative:sport or somethingig\\klub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|c:\\users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\zapas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|solutionrelative:sport or somethingig\\zapas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|c:\\users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\historie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|solutionrelative:sport or somethingig\\historie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|c:\\users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\hrac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B54F5DFA-98CC-42E9-919B-488FF252DC94}|sport or somethingig\\sport or somethingig.csproj|solutionrelative:sport or somethingig\\hrac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Klub.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\Klub.cs",
+              "RelativeDocumentMoniker": "sport or somethingig\\Klub.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\Klub.cs",
+              "RelativeToolTip": "sport or somethingig\\Klub.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:16:48.338Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zapas.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\zapas.cs",
+              "RelativeDocumentMoniker": "sport or somethingig\\zapas.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\zapas.cs",
+              "RelativeToolTip": "sport or somethingig\\zapas.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:16:07.808Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "hrac.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\hrac.cs",
+              "RelativeDocumentMoniker": "sport or somethingig\\hrac.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\hrac.cs",
+              "RelativeToolTip": "sport or somethingig\\hrac.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:19:01.705Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "historie.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\historie.cs",
+              "RelativeDocumentMoniker": "sport or somethingig\\historie.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\historie.cs",
+              "RelativeToolTip": "sport or somethingig\\historie.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T18:15:50.211Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\Program.cs",
+              "RelativeDocumentMoniker": "sport or somethingig\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\sport or somethingig\\sport or somethingig\\Program.cs",
+              "RelativeToolTip": "sport or somethingig\\Program.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAE0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T10:42:23.753Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

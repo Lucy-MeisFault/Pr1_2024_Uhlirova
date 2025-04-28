@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\bin\Debug\net8.0\hhhhhh.exe
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\bin\Debug\net8.0\hhhhhh.deps.json
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\bin\Debug\net8.0\hhhhhh.runtimeconfig.json
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\bin\Debug\net8.0\hhhhhh.dll
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\bin\Debug\net8.0\hhhhhh.pdb
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.AssemblyInfo.cs
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.dll
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\refint\hhhhhh.dll
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.pdb
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\hhhhhh.genruntimeconfig.cache
+C:\Users\jakub\source\repos\hhhhhh\hhhhhh\obj\Debug\net8.0\ref\hhhhhh.dll

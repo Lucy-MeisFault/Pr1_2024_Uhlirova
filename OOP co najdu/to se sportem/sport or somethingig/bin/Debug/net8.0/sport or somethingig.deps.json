@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "sport or somethingig/1.0.0": {
+        "runtime": {
+          "sport or somethingig.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sport or somethingig/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

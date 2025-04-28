@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\superheroes\superheroes\bin\Debug\net8.0\superheroes.exe
+C:\Users\jakub\source\repos\superheroes\superheroes\bin\Debug\net8.0\superheroes.deps.json
+C:\Users\jakub\source\repos\superheroes\superheroes\bin\Debug\net8.0\superheroes.runtimeconfig.json
+C:\Users\jakub\source\repos\superheroes\superheroes\bin\Debug\net8.0\superheroes.dll
+C:\Users\jakub\source\repos\superheroes\superheroes\bin\Debug\net8.0\superheroes.pdb
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.AssemblyInfo.cs
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.dll
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\refint\superheroes.dll
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.pdb
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\superheroes.genruntimeconfig.cache
+C:\Users\jakub\source\repos\superheroes\superheroes\obj\Debug\net8.0\ref\superheroes.dll
