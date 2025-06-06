@@ -192,14 +192,12 @@ namespace Evidence_Úkolů
         {
             var sortedTasks = loggedUser.Tasks.OrderByDescending(t => t.Importance).ToList();
 
-            int i = 1;
             foreach (var task in sortedTasks)
             {
-                Console.Write($"{i}: ");
                 DisplayWithPriority(task.Importance, task.Name);
-                i++;
             }
-
+            Console.WriteLine();
+            Console.WriteLine();
             Console.WriteLine("0: zavřít");
             Console.WriteLine("1: popis úkolu");
 
@@ -207,7 +205,8 @@ namespace Evidence_Úkolů
 
             if (input == 1)
             {
-                i = 1;
+                Console.Clear();
+                int i = 1;
                 foreach (var task in sortedTasks)
                 {
                     Console.WriteLine($"{i}: {task.Name}");
@@ -218,7 +217,7 @@ namespace Evidence_Úkolů
                 int taskNumber;
                 do { taskNumber = ReadInt(); } while (taskNumber < 0 || taskNumber > sortedTasks.Count);
 
-                    Console.WriteLine($"Popis úkolu: {sortedTasks[taskNumber - 1].Description}");
+                    Console.WriteLine($"{sortedTasks[taskNumber - 1].ToString()}");
             }
         }
 
@@ -234,7 +233,7 @@ namespace Evidence_Úkolů
             if (foundUser != null && foundUser.Password == passwordInput)
             {
                 Console.Clear();
-                Console.WriteLine("loged in as " + foundUser);
+                Console.WriteLine("logged in as " + foundUser);
                 return foundUser;
             }
             else

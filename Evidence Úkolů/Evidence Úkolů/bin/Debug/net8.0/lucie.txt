@@ -1,1 +1,1 @@
-Zalít kytky;2;False
+Zalít kytky;2;False;Zalít všechny květiny v obýváku;

@@ -46,6 +46,6 @@
 
     public override string ToString()
     {
-        return name;
+        return $"{name}, {description}    {timeFinished}";
     }
 }

@@ -1,2 +1,2 @@
-Uklidit pokoj;3;False
-Napsat domácí úkol;5;False
+Uklidit pokoj;3;False;Ukliď celý pokoj, včetně podlahy;
+Napsat domácí úkol;5;False;Matematika, kapitola 4, strana 57;
