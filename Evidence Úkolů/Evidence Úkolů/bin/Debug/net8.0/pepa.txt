@@ -1,0 +1,2 @@
+Uklidit pokoj;3;False
+Napsat domácí úkol;5;False
