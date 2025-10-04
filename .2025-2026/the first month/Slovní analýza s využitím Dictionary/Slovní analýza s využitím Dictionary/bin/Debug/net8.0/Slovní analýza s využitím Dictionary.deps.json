@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Slovní analýza s využitím Dictionary/1.0.0": {
+        "runtime": {
+          "Slovní analýza s využitím Dictionary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Slovní analýza s využitím Dictionary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

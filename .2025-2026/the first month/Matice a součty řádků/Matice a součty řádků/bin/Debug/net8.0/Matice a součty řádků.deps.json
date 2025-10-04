@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Matice a součty řádků/1.0.0": {
+        "runtime": {
+          "Matice a součty řádků.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Matice a součty řádků/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

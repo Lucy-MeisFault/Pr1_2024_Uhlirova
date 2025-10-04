@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Matice__dvourozměrné_pole_</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Users\jakub\OneDrive\Plocha\programming\Pr1_2024_Uhl-\.2025-2026\New folder\Matice %28dvourozměrné pole%29.cs" Link="Matice %28dvourozměrné pole%29.cs" />
+  </ItemGroup>
+
+</Project>

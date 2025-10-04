@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Evidence Úkolů")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b6e5937d1e6177334fd25144babf15367e824b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+febab3579eb63b37e827c5e93fb959abecabaf7d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Evidence Úkolů")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Evidence Úkolů")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -32,6 +32,7 @@ namespace Evidence_Úkolů
                 int choice = 0; //menu pred prihlasenim
                 bool userExit = false;
                 Console.WriteLine("menu prihlaseni");
+                Console.WriteLine("---------------");
                 Console.WriteLine("1: prihlasit se");
                 Console.WriteLine("2: vypnout");
                 Console.WriteLine("3: zaregistrovat");

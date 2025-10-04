@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\bin\Debug\net8.0\Matice a součty řádků.exe
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\bin\Debug\net8.0\Matice a součty řádků.deps.json
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\bin\Debug\net8.0\Matice a součty řádků.runtimeconfig.json
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\bin\Debug\net8.0\Matice a součty řádků.dll
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\bin\Debug\net8.0\Matice a součty řádků.pdb
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.dll
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\refint\Matice a součty řádků.dll
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.pdb
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\Matice a součty řádků.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Matice a součty řádků\Matice a součty řádků\obj\Debug\net8.0\ref\Matice a součty řádků.dll

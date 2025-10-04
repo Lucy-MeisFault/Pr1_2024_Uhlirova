@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\bin\Debug\net8.0\Auto a Autopark.exe
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\bin\Debug\net8.0\Auto a Autopark.deps.json
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\bin\Debug\net8.0\Auto a Autopark.runtimeconfig.json
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\bin\Debug\net8.0\Auto a Autopark.dll
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\bin\Debug\net8.0\Auto a Autopark.pdb
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.dll
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\refint\Auto a Autopark.dll
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.pdb
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\Auto a Autopark.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Auto a Autopark\Auto a Autopark\obj\Debug\net8.0\ref\Auto a Autopark.dll

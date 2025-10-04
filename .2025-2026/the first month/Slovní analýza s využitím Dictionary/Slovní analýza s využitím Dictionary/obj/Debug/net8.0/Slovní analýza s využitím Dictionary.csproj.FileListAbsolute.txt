@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\bin\Debug\net8.0\Slovní analýza s využitím Dictionary.exe
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\bin\Debug\net8.0\Slovní analýza s využitím Dictionary.deps.json
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\bin\Debug\net8.0\Slovní analýza s využitím Dictionary.runtimeconfig.json
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\bin\Debug\net8.0\Slovní analýza s využitím Dictionary.dll
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\bin\Debug\net8.0\Slovní analýza s využitím Dictionary.pdb
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.dll
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\refint\Slovní analýza s využitím Dictionary.dll
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.pdb
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\Slovní analýza s využitím Dictionary.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Slovní analýza s využitím Dictionary\Slovní analýza s využitím Dictionary\obj\Debug\net8.0\ref\Slovní analýza s využitím Dictionary.dll

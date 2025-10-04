@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "Evidence \u00DAkol\u016F\\Program.cs",
               "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\Evidence \u00DAkol\u016F\\Evidence \u00DAkol\u016F\\Program.cs",
               "RelativeToolTip": "Evidence \u00DAkol\u016F\\Program.cs",
-              "ViewState": "AgIAALgAAAAAAAAAAAAIwNsAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAowNEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-08T19:37:03.813Z",
               "IsPinned": true,
@@ -46,10 +46,11 @@
               "RelativeDocumentMoniker": "Evidence \u00DAkol\u016F\\Task.cs",
               "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\Evidence \u00DAkol\u016F\\Evidence \u00DAkol\u016F\\Task.cs",
               "RelativeToolTip": "Evidence \u00DAkol\u016F\\Task.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-08T19:38:40.92Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -59,10 +60,11 @@
               "RelativeDocumentMoniker": "Evidence \u00DAkol\u016F\\User.cs",
               "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\Evidence \u00DAkol\u016F\\Evidence \u00DAkol\u016F\\User.cs",
               "RelativeToolTip": "Evidence \u00DAkol\u016F\\User.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-08T19:37:42.203Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             }
           ]
         }
