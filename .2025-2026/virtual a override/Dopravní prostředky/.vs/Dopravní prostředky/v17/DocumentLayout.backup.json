@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|c:\\users\\jakub\\source\\repos\\dopravn\u00ED prost\u0159edky\\dopravn\u00ED prost\u0159edky\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|solutionrelative:dopravn\u00ED prost\u0159edky\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|c:\\users\\jakub\\source\\repos\\dopravn\u00ED prost\u0159edky\\dopravn\u00ED prost\u0159edky\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|solutionrelative:dopravn\u00ED prost\u0159edky\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|c:\\users\\jakub\\source\\repos\\dopravn\u00ED prost\u0159edky\\dopravn\u00ED prost\u0159edky\\kolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|solutionrelative:dopravn\u00ED prost\u0159edky\\kolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|c:\\users\\jakub\\source\\repos\\dopravn\u00ED prost\u0159edky\\dopravn\u00ED prost\u0159edky\\dopravn\u00ED prost\u0159edek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B934006E-598E-48FE-874A-6A89E60918EB}|Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky.csproj|solutionrelative:dopravn\u00ED prost\u0159edky\\dopravn\u00ED prost\u0159edek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dopravn\u00ED prost\u0159edek.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edek.cs",
+              "RelativeDocumentMoniker": "Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edek.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edek.cs",
+              "RelativeToolTip": "Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:27:40.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kolo.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Kolo.cs",
+              "RelativeDocumentMoniker": "Dopravn\u00ED prost\u0159edky\\Kolo.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Kolo.cs",
+              "RelativeToolTip": "Dopravn\u00ED prost\u0159edky\\Kolo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:25:18.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Auto.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Auto.cs",
+              "RelativeDocumentMoniker": "Dopravn\u00ED prost\u0159edky\\Auto.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Auto.cs",
+              "RelativeToolTip": "Dopravn\u00ED prost\u0159edky\\Auto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:24:55.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Program.cs",
+              "RelativeDocumentMoniker": "Dopravn\u00ED prost\u0159edky\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Dopravn\u00ED prost\u0159edky\\Dopravn\u00ED prost\u0159edky\\Program.cs",
+              "RelativeToolTip": "Dopravn\u00ED prost\u0159edky\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:22:48.858Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

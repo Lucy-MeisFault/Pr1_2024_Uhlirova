@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\bin\Debug\net8.0\Zaměstnanec.exe
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\bin\Debug\net8.0\Zaměstnanec.deps.json
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\bin\Debug\net8.0\Zaměstnanec.runtimeconfig.json
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\bin\Debug\net8.0\Zaměstnanec.dll
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\bin\Debug\net8.0\Zaměstnanec.pdb
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.dll
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\refint\Zaměstnanec.dll
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.pdb
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\Zaměstnanec.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Zaměstnanec\Zaměstnanec\obj\Debug\net8.0\ref\Zaměstnanec.dll

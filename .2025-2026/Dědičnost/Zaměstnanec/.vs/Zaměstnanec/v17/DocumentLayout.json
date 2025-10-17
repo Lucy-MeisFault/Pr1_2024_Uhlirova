@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|c:\\users\\jakub\\source\\repos\\zam\u011Bstnanec\\zam\u011Bstnanec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|solutionrelative:zam\u011Bstnanec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|c:\\users\\jakub\\source\\repos\\zam\u011Bstnanec\\zam\u011Bstnanec\\zamestnanec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|solutionrelative:zam\u011Bstnanec\\zamestnanec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|c:\\users\\jakub\\source\\repos\\zam\u011Bstnanec\\zam\u011Bstnanec\\programator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|solutionrelative:zam\u011Bstnanec\\programator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|c:\\users\\jakub\\source\\repos\\zam\u011Bstnanec\\zam\u011Bstnanec\\ucitel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03AFEE0A-F327-42DF-A338-D876709163F7}|Zam\u011Bstnanec\\Zam\u011Bstnanec.csproj|solutionrelative:zam\u011Bstnanec\\ucitel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "programator.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\programator.cs",
+              "RelativeDocumentMoniker": "Zam\u011Bstnanec\\programator.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\programator.cs",
+              "RelativeToolTip": "Zam\u011Bstnanec\\programator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:25:59.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucitel.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\ucitel.cs",
+              "RelativeDocumentMoniker": "Zam\u011Bstnanec\\ucitel.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\ucitel.cs",
+              "RelativeToolTip": "Zam\u011Bstnanec\\ucitel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:25:51.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zamestnanec.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\Zamestnanec.cs",
+              "RelativeDocumentMoniker": "Zam\u011Bstnanec\\Zamestnanec.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\Zamestnanec.cs",
+              "RelativeToolTip": "Zam\u011Bstnanec\\Zamestnanec.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:23:13.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\Program.cs",
+              "RelativeDocumentMoniker": "Zam\u011Bstnanec\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Zam\u011Bstnanec\\Zam\u011Bstnanec\\Program.cs",
+              "RelativeToolTip": "Zam\u011Bstnanec\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:21:34.831Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
