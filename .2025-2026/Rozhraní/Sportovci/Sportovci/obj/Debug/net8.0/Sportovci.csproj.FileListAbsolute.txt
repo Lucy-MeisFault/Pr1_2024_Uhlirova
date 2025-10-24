@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Sportovci\Sportovci\bin\Debug\net8.0\Sportovci.exe
+C:\Users\jakub\source\repos\Sportovci\Sportovci\bin\Debug\net8.0\Sportovci.deps.json
+C:\Users\jakub\source\repos\Sportovci\Sportovci\bin\Debug\net8.0\Sportovci.runtimeconfig.json
+C:\Users\jakub\source\repos\Sportovci\Sportovci\bin\Debug\net8.0\Sportovci.dll
+C:\Users\jakub\source\repos\Sportovci\Sportovci\bin\Debug\net8.0\Sportovci.pdb
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.dll
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\refint\Sportovci.dll
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.pdb
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\Sportovci.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Sportovci\Sportovci\obj\Debug\net8.0\ref\Sportovci.dll

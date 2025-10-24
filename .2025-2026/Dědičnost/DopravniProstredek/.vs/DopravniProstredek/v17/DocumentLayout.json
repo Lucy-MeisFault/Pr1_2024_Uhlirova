@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\kolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\kolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\dopravniprostredek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\dopravniprostredek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\kolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\kolo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\d\u011Bdi\u010Dnost\\dopravniprostredek\\dopravniprostredek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F81509-3C19-404C-8FE9-136BC3B46176}|DopravniProstredek\\DopravniProstredek.csproj|solutionrelative:dopravniprostredek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,23 +26,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Kolo.cs",
-              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Kolo.cs",
-              "RelativeDocumentMoniker": "DopravniProstredek\\Kolo.cs",
-              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Kolo.cs",
-              "RelativeToolTip": "DopravniProstredek\\Kolo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T15:14:34.065Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Auto.cs",
               "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Auto.cs",
               "RelativeDocumentMoniker": "DopravniProstredek\\Auto.cs",
@@ -50,11 +38,27 @@
               "RelativeToolTip": "DopravniProstredek\\Auto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:59:25.98Z"
+              "WhenOpened": "2025-10-17T14:59:25.98Z",
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Kolo.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Kolo.cs",
+              "RelativeDocumentMoniker": "DopravniProstredek\\Kolo.cs",
+              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Kolo.cs",
+              "RelativeToolTip": "DopravniProstredek\\Kolo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:14:34.065Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "DopravniProstredek.cs",
               "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\DopravniProstredek.cs",
               "RelativeDocumentMoniker": "DopravniProstredek\\DopravniProstredek.cs",
@@ -62,17 +66,18 @@
               "RelativeToolTip": "DopravniProstredek\\DopravniProstredek.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:57:25.874Z"
+              "WhenOpened": "2025-10-17T14:57:25.874Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Program.cs",
               "RelativeDocumentMoniker": "DopravniProstredek\\Program.cs",
               "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\D\u011Bdi\u010Dnost\\DopravniProstredek\\DopravniProstredek\\Program.cs",
               "RelativeToolTip": "DopravniProstredek\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAwAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-17T14:56:12.086Z",
               "EditorCaption": ""
