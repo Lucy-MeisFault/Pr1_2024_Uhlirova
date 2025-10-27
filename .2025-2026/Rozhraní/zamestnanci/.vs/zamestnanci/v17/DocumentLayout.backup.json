@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\zamestnanci\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D0F44B-A2EA-49F2-BD0E-322E0FA76243}|zamestnanci\\zamestnanci.csproj|c:\\users\\jakub\\source\\repos\\zamestnanci\\zamestnanci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5D0F44B-A2EA-49F2-BD0E-322E0FA76243}|zamestnanci\\zamestnanci.csproj|solutionrelative:zamestnanci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D0F44B-A2EA-49F2-BD0E-322E0FA76243}|zamestnanci\\zamestnanci.csproj|c:\\users\\jakub\\source\\repos\\zamestnanci\\zamestnanci\\zamestnanec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5D0F44B-A2EA-49F2-BD0E-322E0FA76243}|zamestnanci\\zamestnanci.csproj|solutionrelative:zamestnanci\\zamestnanec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zamestnanec.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\zamestnanci\\zamestnanci\\Zamestnanec.cs",
+              "RelativeDocumentMoniker": "zamestnanci\\Zamestnanec.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\zamestnanci\\zamestnanci\\Zamestnanec.cs",
+              "RelativeToolTip": "zamestnanci\\Zamestnanec.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvxwAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:42:33.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\zamestnanci\\zamestnanci\\Program.cs",
+              "RelativeDocumentMoniker": "zamestnanci\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\zamestnanci\\zamestnanci\\Program.cs",
+              "RelativeToolTip": "zamestnanci\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:30:26.022Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\bin\Debug\net8.0\zamestnanci.exe
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\bin\Debug\net8.0\zamestnanci.deps.json
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\bin\Debug\net8.0\zamestnanci.runtimeconfig.json
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\bin\Debug\net8.0\zamestnanci.dll
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\bin\Debug\net8.0\zamestnanci.pdb
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.AssemblyInfo.cs
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.dll
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\refint\zamestnanci.dll
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.pdb
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\zamestnanci.genruntimeconfig.cache
+C:\Users\jakub\source\repos\zamestnanci\zamestnanci\obj\Debug\net8.0\ref\zamestnanci.dll

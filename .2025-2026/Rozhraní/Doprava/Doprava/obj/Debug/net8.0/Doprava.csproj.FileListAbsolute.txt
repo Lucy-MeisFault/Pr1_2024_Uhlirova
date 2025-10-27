@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Doprava\Doprava\bin\Debug\net8.0\Doprava.exe
+C:\Users\jakub\source\repos\Doprava\Doprava\bin\Debug\net8.0\Doprava.deps.json
+C:\Users\jakub\source\repos\Doprava\Doprava\bin\Debug\net8.0\Doprava.runtimeconfig.json
+C:\Users\jakub\source\repos\Doprava\Doprava\bin\Debug\net8.0\Doprava.dll
+C:\Users\jakub\source\repos\Doprava\Doprava\bin\Debug\net8.0\Doprava.pdb
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.dll
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\refint\Doprava.dll
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.pdb
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\Doprava.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Doprava\Doprava\obj\Debug\net8.0\ref\Doprava.dll

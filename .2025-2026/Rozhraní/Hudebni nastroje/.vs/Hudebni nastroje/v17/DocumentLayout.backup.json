@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\Hudebni nastroje\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24D3CC45-F15A-4F57-8DF9-9489074133BC}|Hudebni nastroje\\Hudebni nastroje.csproj|c:\\users\\jakub\\source\\repos\\hudebni nastroje\\hudebni nastroje\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24D3CC45-F15A-4F57-8DF9-9489074133BC}|Hudebni nastroje\\Hudebni nastroje.csproj|solutionrelative:hudebni nastroje\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24D3CC45-F15A-4F57-8DF9-9489074133BC}|Hudebni nastroje\\Hudebni nastroje.csproj|c:\\users\\jakub\\source\\repos\\hudebni nastroje\\hudebni nastroje\\hudebninastroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24D3CC45-F15A-4F57-8DF9-9489074133BC}|Hudebni nastroje\\Hudebni nastroje.csproj|solutionrelative:hudebni nastroje\\hudebninastroj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "hudebniNastroj.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Hudebni nastroje\\Hudebni nastroje\\hudebniNastroj.cs",
+              "RelativeDocumentMoniker": "Hudebni nastroje\\hudebniNastroj.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Hudebni nastroje\\Hudebni nastroje\\hudebniNastroj.cs",
+              "RelativeToolTip": "Hudebni nastroje\\hudebniNastroj.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:05:44.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Hudebni nastroje\\Hudebni nastroje\\Program.cs",
+              "RelativeDocumentMoniker": "Hudebni nastroje\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Hudebni nastroje\\Hudebni nastroje\\Program.cs",
+              "RelativeToolTip": "Hudebni nastroje\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:03:45.071Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
