@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\eshop\eshop\bin\Debug\net8.0\eshop.exe
+C:\Users\jakub\source\repos\eshop\eshop\bin\Debug\net8.0\eshop.deps.json
+C:\Users\jakub\source\repos\eshop\eshop\bin\Debug\net8.0\eshop.runtimeconfig.json
+C:\Users\jakub\source\repos\eshop\eshop\bin\Debug\net8.0\eshop.dll
+C:\Users\jakub\source\repos\eshop\eshop\bin\Debug\net8.0\eshop.pdb
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.AssemblyInfo.cs
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.dll
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\refint\eshop.dll
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.pdb
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\eshop.genruntimeconfig.cache
+C:\Users\jakub\source\repos\eshop\eshop\obj\Debug\net8.0\ref\eshop.dll
