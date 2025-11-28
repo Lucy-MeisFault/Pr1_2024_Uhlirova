@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCD9C788-AFDB-45A4-B689-74FD1024DCD4}|Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F.csproj|c:\\users\\jakub\\source\\repos\\spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCD9C788-AFDB-45A4-B689-74FD1024DCD4}|Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F.csproj|solutionrelative:spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Program.cs",
+              "RelativeDocumentMoniker": "Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Program.cs",
+              "RelativeToolTip": "Spr\u00E1va fronty z\u00E1kazn\u00EDk\u016F\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:38:34.634Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

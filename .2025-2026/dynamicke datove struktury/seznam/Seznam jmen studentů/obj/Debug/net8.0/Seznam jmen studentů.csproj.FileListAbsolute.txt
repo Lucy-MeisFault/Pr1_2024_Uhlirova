@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\bin\Debug\net8.0\Seznam jmen studentů.exe
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\bin\Debug\net8.0\Seznam jmen studentů.deps.json
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\bin\Debug\net8.0\Seznam jmen studentů.runtimeconfig.json
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\bin\Debug\net8.0\Seznam jmen studentů.dll
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\bin\Debug\net8.0\Seznam jmen studentů.pdb
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.dll
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\refint\Seznam jmen studentů.dll
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.pdb
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\Seznam jmen studentů.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Seznam jmen studentů\Seznam jmen studentů\obj\Debug\net8.0\ref\Seznam jmen studentů.dll

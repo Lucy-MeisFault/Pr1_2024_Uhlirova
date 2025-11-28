@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Historie prohlížeče/1.0.0": {
+        "runtime": {
+          "Historie prohlížeče.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Historie prohlížeče/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\bin\Debug\net8.0\Správa fronty zákazníků.exe
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\bin\Debug\net8.0\Správa fronty zákazníků.deps.json
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\bin\Debug\net8.0\Správa fronty zákazníků.runtimeconfig.json
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\bin\Debug\net8.0\Správa fronty zákazníků.dll
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\bin\Debug\net8.0\Správa fronty zákazníků.pdb
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.AssemblyInfoInputs.cache
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.AssemblyInfo.cs
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.csproj.CoreCompileInputs.cache
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.dll
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\refint\Správa fronty zákazníků.dll
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.pdb
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\Správa fronty zákazníků.genruntimeconfig.cache
+C:\Users\jakub\source\repos\Správa fronty zákazníků\Správa fronty zákazníků\obj\Debug\net8.0\ref\Správa fronty zákazníků.dll

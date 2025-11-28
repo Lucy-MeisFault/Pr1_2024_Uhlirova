@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40424346-C9C7-42DA-9565-B903D51B53F5}|Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty.csproj|c:\\users\\jakub\\source\\repos\\syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40424346-C9C7-42DA-9565-B903D51B53F5}|Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty.csproj|solutionrelative:syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Program.cs",
+              "RelativeDocumentMoniker": "Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\source\\repos\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Program.cs",
+              "RelativeToolTip": "Syst\u00E9m vyvol\u00E1v\u00E1n\u00ED student\u016F pomoc\u00ED fronty\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T08:52:13.059Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
