@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "serializace", "serializace\serializace.csproj", "{452E246D-1D39-46DF-9DF8-62B026595FDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{452E246D-1D39-46DF-9DF8-62B026595FDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{452E246D-1D39-46DF-9DF8-62B026595FDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{452E246D-1D39-46DF-9DF8-62B026595FDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{452E246D-1D39-46DF-9DF8-62B026595FDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3942BEEC-5FF6-471D-906D-D8DACB1F66F4}
+	EndGlobalSection
+EndGlobal
