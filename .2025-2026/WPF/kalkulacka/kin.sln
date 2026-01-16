@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "kin", "kin\kin.csproj", "{CA9E3F0D-089E-49F8-A9FE-FDE1D29351A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA9E3F0D-089E-49F8-A9FE-FDE1D29351A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA9E3F0D-089E-49F8-A9FE-FDE1D29351A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA9E3F0D-089E-49F8-A9FE-FDE1D29351A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA9E3F0D-089E-49F8-A9FE-FDE1D29351A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5E14856-2E27-424B-8AE6-ECC0BAA98357}
+	EndGlobalSection
+EndGlobal
