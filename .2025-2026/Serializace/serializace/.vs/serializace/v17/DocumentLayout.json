@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jakub\\source\\repos\\serializace\\",
+  "WorkspaceRootPath": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|c:\\users\\jakub\\source\\repos\\serializace\\serializace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\serializace\\serializace\\serializace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|solutionrelative:serializace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|c:\\users\\jakub\\source\\repos\\serializace\\serializace\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\serializace\\serializace\\serializace\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|solutionrelative:serializace\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|c:\\users\\jakub\\source\\repos\\serializace\\serializace\\trida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|c:\\users\\jakub\\onedrive\\plocha\\programming\\pr1_2024_uhl-\\.2025-2026\\serializace\\serializace\\serializace\\trida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{452E246D-1D39-46DF-9DF8-62B026595FDE}|serializace\\serializace.csproj|solutionrelative:serializace\\trida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,37 +28,35 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Trida.cs",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\serializace\\serializace\\Trida.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\serializace\\Trida.cs",
               "RelativeDocumentMoniker": "serializace\\Trida.cs",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\serializace\\serializace\\Trida.cs",
+              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\serializace\\Trida.cs",
               "RelativeToolTip": "serializace\\Trida.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T09:19:33.873Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-28T09:19:33.873Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\serializace\\serializace\\Student.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\serializace\\Student.cs",
               "RelativeDocumentMoniker": "serializace\\Student.cs",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\serializace\\serializace\\Student.cs",
+              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\serializace\\Student.cs",
               "RelativeToolTip": "serializace\\Student.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAADwvw8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T09:11:11.664Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-28T09:11:11.664Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jakub\\source\\repos\\serializace\\serializace\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\serializace\\Program.cs",
               "RelativeDocumentMoniker": "serializace\\Program.cs",
-              "ToolTip": "C:\\Users\\jakub\\source\\repos\\serializace\\serializace\\Program.cs",
+              "ToolTip": "C:\\Users\\jakub\\OneDrive\\Plocha\\programming\\Pr1_2024_Uhl-\\.2025-2026\\Serializace\\serializace\\serializace\\Program.cs",
               "RelativeToolTip": "serializace\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwC0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-28T09:10:42.493Z",
               "EditorCaption": ""

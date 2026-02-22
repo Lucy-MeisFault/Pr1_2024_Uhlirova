@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("serializace")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06c0ad511053969ccc1660c594ec1dcfd89d8566")]
 [assembly: System.Reflection.AssemblyProductAttribute("serializace")]
 [assembly: System.Reflection.AssemblyTitleAttribute("serializace")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
